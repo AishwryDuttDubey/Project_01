@@ -29,5 +29,3 @@ Analysis of global population data (World Bank, 2024). Includes total population
 ## Tech Stack
 - **Source:** World Bank  
 - **Tools:** Python, Pandas, Matplotlib/Seaborn  
-
-# PRODIGY_DS_01
